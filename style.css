@@ -1,0 +1,1251 @@
+@import url(font-awesome.min.css);
+
+body {
+    height: 100vh;
+    width: 100vw;
+    padding: 0;
+    margin: 0;
+}
+
+.banner {
+    background-image: url("first pict.png");
+    position: relative;
+} 
+
+.logo {
+    position: absolute;
+    background-image: url(logo\ of\ business.png);
+    bottom: 480px;
+    z-index: 7;
+}
+
+.fonction {
+    justify-content: center;
+    display: flex;
+    position: absolute;
+    text-transform: uppercase;
+    bottom: 508px;
+    left: 340px;
+
+}
+
+.fonction ul {
+    list-style-type: none;
+    display: flex;
+}
+
+.fonction li {
+    margin: 15px;
+}
+
+.fonction a {
+    text-decoration: none;
+    color: black;
+}
+
+.fonction a:hover {
+    color: rgb(4, 97, 4);
+}
+
+.sign {
+    background-color: green;
+    list-style-type: none;
+    text-decoration: none;
+}
+
+.sign a {
+    color: white;
+}
+
+.sign a:hover {
+    color: blue;
+}
+
+.search {
+    left: 700px;
+    padding: 5px;
+}
+
+.search-btn {
+    width: 3px;
+    height: 3px;
+    background-color: black;
+    padding: 15px;
+}
+
+.paragraphe h3 {
+    position: absolute;
+    background-image: url(banner-img.png);
+    bottom: 220px;
+    left: 150px;
+    text-transform: uppercase;
+    font-size: 50px;
+    font-style: normal;
+    font-weight: 400px;
+    font-weight: bold;
+    background: none;
+    font-family: 'sedan sc', serif;
+}
+
+.paragraphe h4 {
+    position: absolute;
+    background-image: url(banner-img.png);
+    bottom: 170px;
+    left: 150px;
+    text-transform: uppercase;
+    font-size: 30px;
+    font-style: normal;
+    font-weight: 300px;
+    font-weight: bold;
+    color: green;
+    background: none;
+    font-family: 'sedan sc', serif;
+}
+
+.paragraphe p {
+    color: green;
+    font-style: normal;
+    position: absolute;
+    background-image: url(banner-img.png);
+    left: 150px;
+    bottom: 140px;
+    text-transform: capitalize;
+    font-size: 20px;
+    background: none;
+}
+
+.about {
+    background-image: url(banner-img.png);
+    position: absolute;
+    left: 150px;
+    bottom: 70px;
+    list-style-type: none;
+    border-radius: 10px;
+    padding-left: 50px;
+    padding-right: 50px;
+    padding-bottom: 15px;
+    padding-top: 15px;
+    font-size: 20px;
+    background-color: green;
+}
+
+.about a {
+    color: white;
+    text-decoration: none;
+}
+
+.headered {
+    display: flex;
+    text-transform: uppercase;
+    background-color: white;
+    width: 100%;
+    height: 70px;
+    top: 0;
+    left: 0;
+}
+
+.logon {
+    right: 700px;
+    height: 80px;
+    width: 100%;
+}
+
+.aboutus h1 {
+    background-color: rgb(7, 31, 75);
+    color: white;
+    font-size: 25px;
+    text-transform: uppercase;
+    font-style: normal;
+    width: 100%;
+    height: 30px;
+    padding-left: 70px;
+    padding-right: 70px;
+    padding-top: 30px;
+    padding-bottom: 40px;
+}
+
+.aboute {
+    display: flex;
+}
+
+.number p {
+    font-size: 180px;
+    color: rgb(160, 179, 180);
+    margin-left: 80px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.aboutco {
+    left: 600px;
+}
+
+.abouten p {
+    color: black;
+    text-transform: uppercase;
+    font-size: 20px;
+    font-weight: 700px;
+    font-weight: bold;
+    margin-top: 65px;
+    margin-left: 20px;
+    font-style: normal;
+    height: 20px;
+    width: 20%;
+}
+
+.aboutc span {
+    color: green;
+    font-size: 45px;
+    font-weight: 700px;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-style: normal;
+    margin-left: 15px;
+    margin-right: 10px;
+    padding-bottom: 1px;
+    height: 20px;
+}
+
+.aboutc {
+    right: 100px;
+}
+
+.aboutc h2 {
+    color: black;
+    font-size: 45px;
+    font-weight: bold;
+    font-weight: 700px;
+    font-style: normal;
+    display: flex;
+    margin-top: 5px;
+    text-transform: uppercase;
+    margin-right: 60px;
+    padding-bottom: 1px;
+    height: 20px;
+}
+
+.aboutc p {
+    color: rgb(76, 133, 137);
+    font-style: normal;
+    margin-left: 15px;
+    padding-bottom: 1px;
+    font-size: 28px;
+    height: 20px;
+}
+
+.container {
+    display: flex;
+}
+
+.contain {
+    color: white;
+    background-color: rgb(6, 28, 70);
+    height: 400px;
+    width: 800px;
+
+}
+
+.contain h1 {
+    text-transform: uppercase;
+    font-size: 40px;
+    padding-left: 30px;
+}
+
+.contain p {
+    font-size: 18px;
+    padding-right: 30px;
+    padding-left: 30px;
+}
+
+.images {
+    display: flex;
+    margin-left: 15px;
+    margin-right: 15px;
+}
+
+.image1 {
+    padding-left: 15px;
+    padding-right: 10px;
+}
+
+.image2 {
+    left: 6px;
+    position: relative;
+    bottom: 0px;
+}
+
+.image3 {
+    position: relative;
+    left: 20px;
+    bottom: 0px;
+}
+
+.image4 {
+    position: relative;
+    left: 35px;
+    bottom: 0px;
+}
+
+.abouthow h2 {
+    color: black;
+    font-size: 35px;
+    font-weight: bold;
+    display: flex;
+    text-transform: uppercase;
+    margin-top: 5px;
+    margin-left: 15px;
+}
+
+.text {
+    color: rgb(76, 133, 137);
+    padding-left: 30px;
+    padding-right: 50px;
+    font-size: 19px;
+}
+
+.buttone {
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    text-transform: capitalize;
+    background-color: rgb(6, 28, 70);
+    margin-left: 550px;
+    margin-right: 550px;
+    margin-bottom: 50px;
+    margin-top: 50px;
+    font-size: 20px;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-bottom: 15px;
+    padding-top: 15px;
+}
+
+.buttone li {
+    list-style-type: none;
+}
+
+.buttone a {
+    color: white;
+    text-decoration: none;
+}
+
+.footer {
+    background-color: rgb(6, 28, 70);
+    height: 520px;
+    width: 100%;
+}
+
+.logone {
+    height: 100px;
+    width: 100%;
+    margin-left: 50px;
+    padding-top: 50px;
+}
+
+.theparent {
+    display: flex;
+}
+
+.contactus {
+    color: white;
+    margin-left: 50px;
+    text-transform: capitalize;
+    font-size: 20px;
+}
+
+.lucide {
+    display: flex;
+}
+
+.location {
+    margin-left: 50px;
+    color: white;
+    text-transform: capitalize;
+    font-size: 15px;
+}
+
+.message {
+    color: white;
+    margin-left: 30px;
+    font-size: 15px;
+}
+
+.appel {
+    color: white;
+    margin-left: 50px;
+    font-size: 15px;
+}
+
+.footerner {
+    display: flex;
+    margin-left: 30px;
+}
+
+.menus h1 {
+    color: white;
+    margin-left: 50px;
+    text-transform: capitalize;
+    font-size: 25px;
+}
+
+.menus ul {
+    list-style-type: none;
+}
+
+.menus a {
+    color: white;
+    text-decoration: none;
+}
+
+.menus li {
+    margin: 10px;
+}
+
+.recent h1 {
+    color: white;
+    text-transform: capitalize;
+    margin-left: 60px;
+    font-size: 25px;
+}
+
+.recent p {
+    color: gray;
+    font-size: 15px;
+    margin-left: 60px;
+}
+
+.newsl h1 {
+    color: white;
+    text-transform: capitalize;
+    font-size: 25px;
+    margin-left: 70px;
+}
+
+.subm span {
+    margin-top: 10px;
+    color: white;
+    text-align: center;
+    border-radius: 5px;
+    font-weight: bold;
+    background-color: green;
+    text-transform: capitalize;
+    width: 100px;
+    margin-left: 70px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+}
+
+.subm {
+    display: flex;
+    flex-direction: column;
+}
+
+.follow h1 {
+    margin-left: 140px;
+    color: white;
+    text-transform: capitalize;
+}
+
+.follow a {
+    color: white;
+    text-decoration: none;
+}
+
+.follow a:hover {
+    color: green;
+}
+
+.follow li {
+    margin: 10px;
+}
+
+.follow ul {
+    list-style-type: none;
+    display: flex;
+}
+
+.copy {
+    background-color: rgb(1, 1, 61);
+    height: 70px auto;
+    width: 100%;
+}
+
+.cop p {
+    color: white;
+    padding-top: 20px;
+    margin-left: 50px;
+}
+
+.privacy ul {
+    list-style-type: none;
+    display: flex;
+}
+
+.privacy li {
+    margin: 10px;
+}
+
+.privacy a {
+    color: white;
+    text-decoration: none;
+}
+
+.privacy {
+    margin-left: 950px;
+}
+
+.digitale {
+    display: grid;
+    grid-template-columns: auto auto auto;
+}
+
+.digital {
+    background-color: azure;
+    height: 330px;
+    width: 350px;
+    border: solid 1px;
+    margin-top: 15px;
+    margin-left: 70px;
+}
+
+.digital h3 {
+    text-transform: uppercase;
+    padding-bottom: 10px;
+    margin-left: 20px;
+    border-bottom: solid 3px black;
+    margin-right: 50px;
+    font-weight: bold;
+}
+
+.digital p {
+    margin-left: 20px;
+    margin-right: 100px;
+    font-size: 17px;
+    margin-top: 5px;
+    color: rgb(96, 138, 138);
+}
+
+.digi {
+    background-color: azure;
+    height: 330px;
+    width: 350px;
+    border: solid 1px;
+    margin-top: 15px;
+    margin-left: 3px;
+
+}
+
+.digi h3 {
+    text-transform: uppercase;
+    padding-bottom: 10px;
+    margin-left: 20px;
+    border-bottom: solid 3px black;
+    margin-right: 50px;
+    font-weight: bold;
+}
+
+.digi p {
+    margin-left: 20px;
+    margin-right: 100px;
+    font-size: 17px;
+    color: rgb(92, 139, 139);
+}
+
+.tal {
+    background-color: azure;
+    height: 330px;
+    width: 350px;
+    border: solid 1px;
+    margin-top: 15px;
+    margin-right: 70px;
+}
+
+.tal h3 {
+    text-transform: uppercase;
+    padding-bottom: 10px;
+    margin-left: 20px;
+    border-bottom: solid 3px black;
+    margin-right: 50px;
+    font-weight: bold;
+}
+
+.tal p {
+    margin-left: 20px;
+    margin-right: 100px;
+    font-size: 17px;
+    color: rgb(88, 135, 135);
+}
+
+.mar {
+    background-color: azure;
+    height: 330px;
+    width: 350px;
+    border: solid 1px;
+    margin-top: 25px;
+    margin-left: 70px;
+}
+
+.mar h3 {
+    text-transform: uppercase;
+    padding-bottom: 10px;
+    margin-left: 20px;
+    border-bottom: solid 3px black;
+    margin-right: 50px;
+    font-weight: bold;
+}
+
+.mar p {
+    margin-left: 20px;
+    margin-right: 100px;
+    font-size: 17px;
+    color: rgb(88, 137, 137);
+}
+
+.ket {
+    background-color: azure;
+    height: 330px;
+    width: 350px;
+    border: solid 1px;
+    margin-top: 25px;
+    margin-left: 3px;
+}
+
+.ket h3 {
+    text-transform: uppercase;
+    padding-bottom: 10px;
+    margin-left: 20px;
+    border-bottom: solid 3px black;
+    margin-right: 50px;
+    font-weight: bold;
+}
+
+.ket p {
+    margin-left: 20px;
+    margin-right: 100px;
+    font-size: 17px;
+    color: rgb(89, 137, 137);
+}
+
+.ing {
+    background-color: azure;
+    height: 330px;
+    width: 350px;
+    border: solid 1px;
+    margin-top: 25px;
+    margin-right: 70px;
+}
+
+.ing h3 {
+    text-transform: uppercase;
+    padding-bottom: 10px;
+    margin-left: 20px;
+    border-bottom: solid 3px black;
+    margin-right: 50px;
+    font-weight: bold;
+}
+
+.ing p {
+    margin-left: 20px;
+    margin-right: 100px;
+    font-size: 17px;
+    color: rgb(93, 142, 142);
+}
+
+.blue {
+    background-color: rgb(6, 28, 70);
+    height: 450px;
+    width: 100%;
+    margin-top: 80px;
+}
+
+.create {
+    display: flex;
+}
+
+.num p {
+    font-size: 170px;
+    color: white;
+    margin-left: 70px;
+    margin-top: 20px;
+    margin-bottom: 0px;
+}
+
+.person h2 {
+    color: white;
+    text-transform: uppercase;
+    font-style: normal;
+    margin-top: 70px;
+    margin-left: 50px;
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.person span {
+    color: rgb(4, 183, 4);
+    font-size: 40px;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-style: normal;
+    margin-left: 5px;
+    margin-top: 60px;
+}
+
+.person p {
+    color: white;
+    margin-left: 50px;
+    font-size: 25px;
+}
+
+.thenum {
+    display: flex;
+}
+
+.twentythree p {
+    color: rgb(4, 183, 4);
+    font-size: 70px;
+    margin-left: 60px;
+    margin-bottom: 5px;
+    margin-top: 0px;
+}
+
+.twentythree h3 {
+    color: rgb(4, 183, 4);
+    margin-left: 60px;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 25px;
+    padding-bottom: 10px;
+    border-bottom: solid 5px white;
+    margin-bottom: 100px;
+}
+
+.seventh p {
+    color: rgb(4, 183, 4);
+    font-size: 70px;
+    margin-left: 250px;
+    margin-bottom: 2px;
+    margin-top: 0px;
+}
+
+.seventh h3 {
+    color: rgb(4, 183, 4);
+    margin-left: 250px;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 25px;
+    padding-bottom: 10px;
+    border-bottom: solid 5px white;
+    margin-bottom: 100px;
+}
+
+.thirtyone p {
+    color: rgb(4, 183, 4);
+    font-size: 70px;
+    margin-left: 320px;
+    margin-bottom: 2px;
+    margin-top: 0px;
+}
+
+.thirtyone h3 {
+    color: rgb(4, 183, 4);
+    margin-left: 320px;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 25px;
+    padding-bottom: 10px;
+    border-bottom: solid 5px white;
+    margin-bottom: 100px;
+}
+
+.twenty p {
+    color: rgb(4, 183, 4);
+    font-size: 70px;
+    margin-left: 70px;
+    margin-bottom: 2px;
+    margin-top: 100px;
+}
+
+.twenty h3 {
+    color: rgb(4, 183, 4);
+    margin-left: 70px;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 25px;
+    padding-bottom: 10px;
+    border-bottom: solid 5px white;
+    margin-bottom: 100px;
+}
+
+.seven p {
+    color: rgb(4, 183, 4);
+    font-size: 70px;
+    margin-left: 200px;
+    margin-bottom: 2px;
+    margin-top: 100px;
+}
+
+.seven h3 {
+    color: rgb(4, 183, 4);
+    margin-left: 200px;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 25px;
+    padding-bottom: 10px;
+    border-bottom: solid 5px white;
+    margin-bottom: 100px;
+}
+
+.thirty p {
+    color: rgb(4, 183, 4);
+    font-size: 70px;
+    margin-left: 280px;
+    margin-bottom: 2px;
+    margin-top: 100px;
+}
+
+.thirty h3 {
+    color: rgb(4, 183, 4);
+    margin-left: 280px;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 25px;
+    padding-bottom: 10px;
+    border-bottom: solid 5px white;
+    margin-bottom: 100px;
+}
+
+.para {
+    margin-left: 60px;
+    margin-right: 50px;
+    color: white;
+    font-size: 18px;
+}
+
+.bluemarine {
+    background-color: rgb(1, 1, 61);
+    height: 650px;
+    width: 100%;
+}
+
+.used {
+    position: absolute;
+    margin-left: 60px;
+    margin-right: 500px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    padding-left: 40px;
+    padding-right: 40px;
+    padding-bottom: 15px;
+    padding-top: 15px;
+    list-style-type: none;
+    font-size: 20px;
+    background-color: green;
+    text-transform: capitalize;
+}
+
+.used a {
+    text-decoration: none;
+    color: white;
+}
+
+.theperson {
+    display: grid;
+    grid-template-columns: auto auto auto;
+}
+
+.person1 img {
+    width: 250px;
+    margin-top: 20px;
+    height: 250px;
+    border-radius: 165px;
+    border: solid 20px rgb(138, 183, 138);
+    margin-left: 80px;
+}
+
+.person1 h3 {
+    text-transform: capitalize;
+    margin-left: 170px;
+    margin-top: 25px;
+    font-size: 25px;
+}
+
+.person1 p {
+    margin-left: 85px;
+    margin-right: 85px;
+    font-size: 20px;
+    margin-bottom: 80px;
+}
+
+.person2 img {
+    width: 250px;
+    height: 250px;
+    margin-top: 20px;
+    border-radius: 165px;
+    border: solid 20px rgb(138, 183, 138);
+    margin-left: 5px;
+}
+
+.person2 h3 {
+    text-transform: capitalize;
+    margin-left: 110px;
+    margin-top: 25px;
+    font-size: 25px;
+}
+
+.person2 p {
+    margin-left: 30px;
+    margin-right: 85px;
+    font-size: 20px;
+    margin-bottom: 80px;
+}
+
+.person3 img {
+    width: 250px;
+    height: 250px;
+    margin-top: 20px;
+    border-radius: 165px;
+    border: solid 20px rgb(138, 183, 138);
+    margin-right: 20px;
+}
+
+.person3 h3 {
+    text-transform: capitalize;
+    margin-left: 100px;
+    margin-top: 25px;
+    font-size: 25px;
+}
+
+.person3 p {
+    margin-left: 10px;
+    margin-right: 85px;
+    font-size: 20px;
+    margin-bottom: 80px;
+}
+
+.name {
+    background-color: rgb(40, 40, 116);
+    height: 50px;
+    width: 200px;
+}
+
+.tech {
+    margin-top: 100px;
+    padding-top: 15px;
+    background: rgb(190, 190, 206);
+    padding-bottom: 20px;
+}
+
+.techgreen h1 {
+    text-transform: capitalize;
+    font-size: 50px;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    color: green;
+}
+
+.techgreen p {
+    text-transform: capitalize;
+    font-size: 20px;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    color: rgb(40, 135, 102);
+    padding-top: 20px;
+    padding-bottom: 10px;
+}
+
+.techgreen ul {
+    display: flex;
+    list-style-type: none;
+}
+
+.techgreen li {
+    margin-right: 55px;
+}
+
+.techgreen a {
+    text-decoration: none;
+    font-size: 20px;
+    color: white;
+    font-weight: bold;
+}
+
+.techgreen a:hover {
+    color: green;
+}
+
+.inscr ul {
+    list-style-type: none;
+    display: flex;
+}
+
+.inscr li {
+    margin-right: 70px;
+}
+
+.inscr a {
+    text-decoration: none;
+    font-size: 20px;
+    color: white;
+    font-weight: bold;
+}
+
+.inscr a:hover {
+    color: green;
+}
+
+.section h2 {
+    margin-left: 140px;
+    border-left: 10px solid green;
+    padding-left: 10px;
+    margin-top: 80px;
+}
+
+#solution h2 {
+    color: green;
+    font-size: 30px;
+    text-transform: capitalize;
+    font-weight: bold;
+}
+
+#solution p {
+    color: black;
+    font-size: 18px;
+    font-weight: bold;
+    margin-left: 140px;
+    margin-right: 160px;
+}
+
+#service h2 {
+    color: green;
+    font-size: 30px;
+    text-transform: capitalize;
+    font-weight: bold;
+}
+
+#service ol {
+    color: black;
+    font-size: 18px;
+    font-weight: bold;
+    margin-left: 120px;
+}
+
+#equipe h2 {
+    color: green;
+    font-size: 30px;
+    text-transform: capitalize;
+    font-weight: bold;
+}
+
+.theimage {
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    text-transform: uppercase;
+}
+
+.personne1 img {
+    width: 150px;
+    height: 150px;
+    margin-top: 20px;
+    border-radius: 50px;
+    border: solid 5px rgb(138, 183, 138);
+    margin-left: 150px;
+}
+
+.personne1 h1 {
+    margin-left: 150px;
+}
+
+.personne1 p {
+    margin-left: 150px;
+}
+
+.personne2 img {
+    width: 150px;
+    height: 150px;
+    margin-top: 20px;
+    border-radius: 50px;
+    border: solid 5px rgb(138, 183, 138);
+}
+
+.personne2 p {
+    margin-left: 30px;
+}
+
+.personne3 img {
+    width: 150px;
+    height: 150px;
+    margin-top: 20px;
+    border-radius: 50px;
+    border: solid 5px rgb(138, 183, 138);
+}
+
+.personne3 p {
+    margin-left: 70px;
+}
+
+.personne4 img {
+    width: 150px;
+    height: 150px;
+    margin-top: 20px;
+    border-radius: 50px;
+    border: solid 5px rgb(138, 183, 138);
+}
+
+.personne4 p {
+    margin-left: 70px;
+}
+
+#blog ol {
+    color: black;
+    font-size: 18px;
+    font-weight: bold;
+    margin-left: 130px;
+}
+
+#blog h2 {
+    color: green;
+    font-size: 30px;
+    text-transform: capitalize;
+    font-weight: bold;
+}
+
+#contact h2 {
+    color: green;
+    font-size: 30px;
+    text-transform: capitalize;
+    font-weight: bold;
+}
+
+#contact p {
+    color: black;
+    font-size: 18px;
+    margin-left: 140px;
+}
+
+#contact ol {
+    color: black;
+    font-size: 18px;
+    font-weight: bold;
+    margin-left: 120px;
+}
+
+footer {
+    background: rgb(190, 190, 206);
+    height: 50px;
+    width: 1000px;
+    text-transform: capitalize;
+    text-align: center;
+    margin-top: 100px;
+    margin-left: 130px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    font-size: 18px;
+    color: rgb(40, 135, 102);
+}
+
+.formular {
+    margin-left: 80px;
+}
+
+#submit {
+    text-transform: uppercase;
+    font-size: 15px;
+    font-weight: bold;
+    color: white;
+    border: none;
+    background-color: green;
+    margin-left: 300px;
+    margin-bottom: 45px;
+    margin-top: 45px;
+    padding: 15px;
+}
+.thelucide{
+    margin-left: 50px;
+}
+
+.lcd1 {
+    height: 8px;
+    width: 8px;
+    background: green;
+   padding: 25px ;
+border-radius: 50px;
+}
+.lcd2{
+    height: 8px;
+    width: 8px;
+    background: green;
+   padding: 25px ;
+border-radius: 50px;
+}
+.lcd3{
+    height: 8px;
+    width: 8px;
+    background: green;
+   padding: 25px ;
+border-radius: 50px;
+}
+.form{
+    display: flex;
+}
+.luc1{
+    display: flex;
+    
+}
+.luc2{
+display: flex;
+}
+.luc3{
+    display: flex;
+}
+.ld1{
+    margin-left: 20px;
+}
+.ld2{
+    margin-left: 20px;
+}
+.ld2 a{
+    text-decoration: none;
+    color:black;
+}
+.ld2 a:hover{
+    color: green;
+}
+.ld3{
+    margin-left: 20px;
+}
+.ld3 a{
+    text-decoration: none;
+    color:black;
+}
+.ld3 a:hover{
+    color: green;
+  
+}
+.envoyer{
+     text-align: center;
+    align-items: center;
+    justify-content: center;
+    text-transform: capitalize;
+    background-color: green;
+    margin-left: 300px;
+    margin-right: 820px;
+    margin-bottom: 80px;
+    margin-top: 15px;
+    font-size: 16px;
+    padding-left: 15px;
+    padding-right: 15px;
+    padding-bottom: 15px;
+    padding-top: 15px;
+    text-transform: uppercase;
+}
+.envoyer li{
+    list-style-type: none;
+}
+.envoyer a{
+    text-decoration: none;
+    color: white;
+}
+
